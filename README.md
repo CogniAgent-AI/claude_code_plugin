@@ -7,7 +7,7 @@ folder, edits, checks, plans, and pushes only after you say yes. A change that d
 ## Install the plugin
 
 ```
-/plugin marketplace add CogniAgent-Platform/cc_plugin
+/plugin marketplace add CogniAgent-AI/cc_plugin
 /plugin install cogniagent@cogniagent
 ```
 
