@@ -1,0 +1,12 @@
+{
+  "name": "cogniagent",
+  "description": "CogniAgent plugins for Claude Code.",
+  "owner": { "name": "CogniAgent" },
+  "plugins": [
+    {
+      "name": "cogniagent",
+      "source": "./",
+      "description": "Edit a CogniAgent agent as files with Claude Code."
+    }
+  ]
+}

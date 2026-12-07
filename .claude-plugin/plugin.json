@@ -1,0 +1,7 @@
+{
+  "name": "cogniagent",
+  "version": "0.1.0",
+  "description": "Edit a CogniAgent agent as files with Claude Code: pull, change, check, plan and push, with your yes before anything goes live.",
+  "author": { "name": "CogniAgent" },
+  "keywords": ["cogniagent", "agents", "cogni"]
+}

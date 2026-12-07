@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cogniagent": {
+      "type": "http",
+      "url": "${COGNI_MCP_URL:-https://embed.cogniagent.ai/mcp}",
+      "headers": { "Authorization": "Bearer ${COGNI_TOKEN:-}" },
+      "headersHelper": "cogni auth header 2>/dev/null || echo '{}'"
+    }
+  }
+}
