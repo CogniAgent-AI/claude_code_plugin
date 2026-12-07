@@ -25,7 +25,7 @@ From a checkout of the app repo, add this folder instead: `/plugin marketplace a
 
 ## Set up, without a terminal (MCP only)
 
-No Node, no CLI. Create a personal token in CogniAgent: Settings, MCP and API tokens. Then start
+No Node, no CLI. Create a personal token in CogniAgent: workspace menu, MCP & API tokens. Then start
 Claude Code with `COGNI_TOKEN` set to it. Claude uses the CogniAgent tools instead of the CLI. Big
 agents are easier with the CLI.
 
